@@ -1,0 +1,201 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+:root {
+  --bright: wow;
+}
+@keyframes glow {
+  0% {
+    background-color: rgba(255, 240, 30, 0.096);
+    box-shadow: 0px 0px 0px 0px #c8f01502;
+  }
+  5% {
+    background-color: rgba(255, 240, 30, 0.747);
+    box-shadow: 0px 0px 20px 5px #c8f015;
+  }
+  20% {
+    background-color: rgba(255, 240, 30, 0.938);
+    box-shadow: 0px 0px 20px 8px #c8f015;
+  }
+  40% {
+    background-color: rgb(255, 240, 30);
+    box-shadow: 0px 0px 20px 3px #c8f015;
+  }
+  60% {
+    background-color: rgba(255, 240, 30, 0.973);
+    box-shadow: 0px 0px 20px 12px #c8f015;
+  }
+  100% {
+    background-color: rgba(255, 240, 30, 0.986);
+    box-shadow: 0px 0px 20px 16px #c8f015;
+  }
+}
+body {
+  background-color: Black;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+#btn {
+  position: absolute;
+  transform: translate(90%, 500%);
+  height: 50px;
+  width: 200px;
+  border-radius: 30%;
+  background-color: #462dcf5b;
+  color: orange;
+  font-size: 30px;
+  display: flex;
+  justify-content: center;
+}
+.container {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.container .ring {
+  position: relative;
+  height: 200px;
+  width: 200px;
+  border-radius: 20%;
+  border-top: 4px solid White;
+  animation: ringgo 5s linear infinite;
+}
+.container .ring:nth-child(1):before {
+  content: "";
+  position: absolute;
+  height: 18px;
+  width: 18px;
+  top: 5%;
+  right: 90%;
+  border-radius: 80%;
+  animation-name: var(--bright);
+  animation-delay: 1.5s;
+  animation-duration: 7.4s;
+  animation-timing-function: linear;
+  animation-iteration-count: infinite;
+  animation-fill-mode: forwards;
+}
+.container .ring:nth-child(1):after {
+  content: "";
+  position: absolute;
+  height: 18px;
+  width: 18px;
+  top: 5%;
+  right: 0%;
+  border-radius: 80%;
+  animation-name: var(--bright);
+  animation-delay: 4s;
+  animation-duration: 5s;
+  animation-timing-function: linear;
+  animation-iteration-count: infinite;
+  animation-fill-mode: forwards;
+}
+.container .ring:nth-child(2) {
+  right: 571px;
+  top: 243px;
+  position: absolute;
+  border-top-right-radius: 0%;
+  transform: rotate(-90deg);
+}
+.container .ring:nth-child(2)::before {
+  content: "";
+  position: absolute;
+  height: 18px;
+  width: 18px;
+  top: 25px;
+  right: 95%;
+  border-radius: 80%;
+  animation-name: var(--bright);
+  animation-delay: 3.74s;
+  animation-duration: 10s;
+  animation-timing-function: linear;
+  animation-iteration-count: infinite;
+  animation-fill-mode: forwards;
+}
+.geetu {
+  position: absolute;
+  height: 200px;
+  width: 200px;
+  top: 50px;
+  right: 50px;
+  border-radius: 80%;
+  background-color: aqua;
+  /* background-image: url(""); */
+  color: gold;
+  font-size: 50px;
+  /* transform-style: preserve-3d; */
+  transform: translate(-50%, 50%);
+  /* transform:skew(0deg); */
+  transform: rotate(360deg);
+  letter-spacing: 8px;
+  line-height: 1;
+  transition: 0.5s linear;
+  z-index: 1;
+  mix-blend-mode: color;
+  animation-name: move;
+  animation-timing-function: linear;
+  animation-duration: 3s;
+  animation-iteration-count: infinite;
+  animation-direction: alternate-reverse;
+  text-shadow: 2px 2px lightsalmon;
+  box-shadow: 2px 2px 2px 2px rgb(171, 11, 192);
+  outline: 4px solid goldenrod;
+  border: 4px ridge aqua;
+  text-decoration: underline 4px violet wavy;
+}
+/* .geetu:hover
+{
+    background-color : wheat;
+    color: black;
+} */
+@keyframes geetu {
+  from {
+    border-radius: 80%;
+  }
+  to {
+    border-radius: 20%;
+  }
+}
+@keyframes move {
+  from {
+    transform: translate(-50%, 50%);
+  }
+  to {
+    transform: translate(-20%, 20%);
+  }
+}
+
+@keyframes geetu {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+/* .ram
+{
+    position: absolute;
+    height: 200px;
+    width: 200px;
+    color: red;
+    top: 50px;
+    right: 50px;
+    background-color: yellow;
+
+} */
+
+/*TO BE DONE::-->
+:hover , :active , :focus , ::placeholder ,  ::selection ::before ::after
+Css scrollbar properties
+Css grid
+Css flexbox 
+Css media queries 
+How to make typewriter effect
+Css mix blend mode
+Css linearGradient & radialGradient*/
